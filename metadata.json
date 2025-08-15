@@ -1,0 +1,6 @@
+{
+  "name": "Monitoring HM",
+  "description": "Aplikasi untuk memonitor jam kerja (hour meter) alat berat, produktivitas, dan membuat laporan operasional.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
